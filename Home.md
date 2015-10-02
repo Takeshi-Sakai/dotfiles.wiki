@@ -29,7 +29,7 @@ vimdoc-ja/
 
     
 
-```Mac OSXの場合のコピー先ディレクトリ
+```:Mac OSXの場合のコピー先ディレクトリ
 $HOME
   |
   +-- .vim/
