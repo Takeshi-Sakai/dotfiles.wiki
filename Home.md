@@ -9,7 +9,6 @@ Welcome to the dotfiles wiki!
    このページから圧縮ファイルをダウンロード
 
 2. ダウンロードしたファイルを解凍する
-
 ```
 vimdoc-ja/
   |
