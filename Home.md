@@ -7,7 +7,7 @@ Welcome to the dotfiles wiki!
    http://www.kaoriya.net/vimdoc_j/
    このページから圧縮ファイルをダウンロード
 2. ダウンロードしたファイルを解凍する
-runtime/
+``runtime/
   |
   +-- doc/
   |     +-- ada.jax
