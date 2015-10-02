@@ -52,3 +52,18 @@ Welcome to the dotfiles wiki!
     ```vim:
     :helptags $HOME/.vim/doc
     ```
+
+5. helpドキュメントの検索順番を 英語 → 日本語 とする
+
+    vimエディタ設定ファイルを書き換える
+
+    ```vim:
+    set helplang=en,ja
+    ```
+
+メモ
+helpを日本語や英語を切り替える
+```vim
+:help {検索文字}@ja
+:helpgrep {検索文字}@en
+```
