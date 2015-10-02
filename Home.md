@@ -49,6 +49,6 @@ Welcome to the dotfiles wiki!
 
     vimエディタを起動し設定ファイルディレクトリに配置した「jax」ファイルに、helptagsコマンドを実行する
 
-        ```Vim:
-        :helptags $HOME/.vim/doc
-        ```
+    ```Vim:
+    :helptags $HOME/.vim/doc
+    ```
