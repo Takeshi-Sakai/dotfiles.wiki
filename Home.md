@@ -11,7 +11,7 @@ Welcome to the dotfiles wiki!
 2. ダウンロードしたファイルを解凍する
 
 ```
-runtime/
+vimdoc-ja/
   |
   +-- doc/
   |     +-- ada.jax
@@ -23,4 +23,18 @@ runtime/
   |
   +-- syntax/
         +-- help_ja.vim
+```
+
+3. 解凍したhelpドキュメントを所定のディレクトリに移動する
+
+Mac OSXの場合のコピー先ディレクトリ
+
+```
+$HOME
+  |
+  +-- .vim/
+        |
+        +-- doc/     （このディレクトリに拡張子「jax」のファイルをコピー）
+        |
+        +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
 ```
