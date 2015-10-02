@@ -48,3 +48,11 @@ $HOME
         |
         +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
 ```
+
+4. helptagsコマンドで追加したhelpドキュメントを適応させる
+
+vimエディタを起動し設定ファイルディレクトリに配置した「jax」ファイルに、helptagsコマンドを実行する
+
+```Vim:
+:helptags $HOME/.vim/doc
+```
