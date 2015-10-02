@@ -25,32 +25,30 @@ Welcome to the dotfiles wiki!
 
 3. 解凍したhelpドキュメントを所定のディレクトリに移動する
 
-Mac OSXの場合のコピー先ディレクトリ
-```
-$HOME
-  |
-  +-- .vim/
-        |
-        +-- doc/     （このディレクトリに拡張子「jax」のファイルをコピー）
-        |
-        +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
-```
+    Mac OSXの場合のコピー先ディレクトリ
 
-Windowsの場合のコピー先ディレクトリ
-```
-$HOME
-  |
-  +-- vimfiles/
-        |
-        +-- doc/     （このディレクトリに拡張子「jax」のファイルをコピー）
-        |
-        +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
-```
+        $HOME
+          |
+          +-- .vim/
+                |
+                +-- doc/     （このディレクトリに拡張子「jax」のファイルをコピー）
+                |
+                +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
+
+    Windowsの場合のコピー先ディレクトリ
+
+        $HOME
+          |
+          +-- vimfiles/
+                |
+                +-- doc/     （このディレクトリに拡張子「jax」のファイルをコピー）
+                |
+                +-- syntax/  （このディレクトリに「help_ja.vim」をコピー）
 
 4. helptagsコマンドで追加したhelpドキュメントを適応させる
 
-vimエディタを起動し設定ファイルディレクトリに配置した「jax」ファイルに、helptagsコマンドを実行する
+    vimエディタを起動し設定ファイルディレクトリに配置した「jax」ファイルに、helptagsコマンドを実行する
 
-```Vim:
-:helptags $HOME/.vim/doc
-```
+        ```Vim:
+        :helptags $HOME/.vim/doc
+        ```
