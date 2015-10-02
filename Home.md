@@ -24,7 +24,6 @@ vimdoc-ja/
   +-- syntax/
         +-- help_ja.vim
 ```
-
 3. 解凍したhelpドキュメントを所定のディレクトリに移動する
 
 Mac OSXの場合のコピー先ディレクトリ
