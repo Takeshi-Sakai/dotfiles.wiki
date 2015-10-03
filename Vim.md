@@ -1,8 +1,6 @@
-## Vim 全般の設定
+#### 設定の確認
 
-### 設定の確認
-
-### Vim doc の日本語化
+#### Vim doc の日本語化
 1. 日本語のhelpドキュメントをダウンロードする
 
    [vimdoc-ja](http://www.kaoriya.net/vimdoc_j/)  
