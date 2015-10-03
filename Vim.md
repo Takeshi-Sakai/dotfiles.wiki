@@ -1,12 +1,12 @@
-Welcome to the dotfiles wiki!
+## Vim 全般の設定
 
-# Vim
+### 設定の確認
 
 ### Vim doc の日本語化
 1. 日本語のhelpドキュメントをダウンロードする
 
-   [vimdoc-ja](http://www.kaoriya.net/vimdoc_j/)
-   このページから圧縮ファイルをダウンロード
+   [vimdoc-ja](http://www.kaoriya.net/vimdoc_j/)  
+   このページから圧縮ファイルをダウンロード  
 
 2. ダウンロードしたファイルを解凍する
 
