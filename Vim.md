@@ -2,10 +2,10 @@ Welcome to the dotfiles wiki!
 
 # Vim
 
-## Vim doc の日本語化
+### Vim doc の日本語化
 1. 日本語のhelpドキュメントをダウンロードする
 
-   http://www.kaoriya.net/vimdoc_j/  
+   [vimdoc-ja](http://www.kaoriya.net/vimdoc_j/)
    このページから圧縮ファイルをダウンロード
 
 2. ダウンロードしたファイルを解凍する
