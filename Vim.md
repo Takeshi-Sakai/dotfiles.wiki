@@ -12,6 +12,34 @@
 ```
 :register
 ```
+- バッファの状態
+```
+:buffers
+```
+- 関数の定義
+```
+:functions
+```
+- マッピングの定義
+```
+:map
+:nmap
+:imap
+:noremap
+:nnoremap
+```
+- autocmd の定義
+```
+:autocmd  "autocmd の定義の一覧を表示
+:augroup  "autocmd のグループの定義の一覧を表示
+```
+- コマンドの定義
+```
+:command
+```
+
+#### help の使い方
+
 
 #### Vim doc の日本語化
 1. 日本語のhelpドキュメントをダウンロードする
