@@ -1,3 +1,8 @@
+コマンドのhelp  
+```
+:help NERDTreeMappings
+```
+
 ファイル操作系
 
 |コマンド|説明|
